@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# MacOS files
+.DS_Store
+
+# Python package/build files
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# CSV or dataset files (optional: if you don't want to push large datasets)
+data/*.csv
+data/*.zip
+
+# PyCharm project files
+.idea/
+
+# Python environment variables
+*.env
